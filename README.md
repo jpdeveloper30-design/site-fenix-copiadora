@@ -1,5 +1,13 @@
 # Site Fênix Copiadora
 
-Site da Fênix Copiadora.
+Site institucional da Fênix Copiadora, com apresentação da empresa, serviços de cópias e impressões e canais de contato.
 
-[Acessar o site](index.html)
+## Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+
+## Site oficial
+
+[fenixcopiadora.com.br](https://fenixcopiadora.com.br)
